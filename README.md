@@ -37,13 +37,3 @@
 | **[Class-D-Audio-Amplifier](https://github.com/yourusername/class-d-audio-amplifier)** | High-efficiency audio amplification system design and hardware testing. | Altium Designer, Analog Circuitry |
 
 ---
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
-</p>
